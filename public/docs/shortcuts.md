@@ -5,7 +5,7 @@
 
 1. Create a new shortcut with the target as the path to your shell of choice by right clicking anywhere on your screen saver and hitting new > shortcut. 
 
-2. Open up the properties of the shortcut and fix the `target` to call the [local startup script](https://github.com/dawitalemu4/keycurl/blob/main/startup.sh) or [docker startup script](https://github.com/dawitalemu4/keycurl/blob/main/.docker-setup/startup.sh) in your keycurl folder and set the `start in` as the path to directory of keycurl.
+2. Open up the properties of the shortcut and fix the `target` to call the [local startup script](https://github.com/4dawit/keycurl/blob/main/startup.sh) or [docker startup script](https://github.com/4dawit/keycurl/blob/main/.docker-setup/startup.sh) in your keycurl folder and set the `start in` as the path to directory of keycurl.
 
 > my target path: `"C:\Program Files\Git\bin\bash.exe" -i -l -c './startup.sh'"` 
 >
@@ -17,13 +17,13 @@
 
 > My Final Result:
 >
-> ![Screenshot 2024-04-22 172446](https://github.com/dawitalemu4/postwoman/assets/106638403/a745f410-d117-4d8d-a5a5-02e73a256b6b)
+> ![Screenshot 2024-04-22 172446](https://github.com/4dawit/postwoman/assets/106638403/a745f410-d117-4d8d-a5a5-02e73a256b6b)
 
 ## Mac
 
 1. Create a new shell shortcut in the mac shortcuts app.
 
-2. Copy the [local startup script](https://github.com/dawitalemu4/keycurl/blob/main/startup.sh) or [docker startup script](https://github.com/dawitalemu4/keycurl/blob/main/.docker-setup/startup.sh) into the command field with the shell type being zsh.
+2. Copy the [local startup script](https://github.com/4dawit/keycurl/blob/main/startup.sh) or [docker startup script](https://github.com/4dawit/keycurl/blob/main/.docker-setup/startup.sh) into the command field with the shell type being zsh.
 
 3. Click the shortcuts icon on the mac toolbar and click on the shortcut you just created to run keycurl.
 
@@ -31,4 +31,4 @@
 
 > Final Result:
 >
-> ![image](https://github.com/dawitalemu4/postwoman/assets/106638403/77edf915-6a1f-4e54-bc80-4ded295c9ea9)
+> ![image](https://github.com/4dawit/postwoman/assets/106638403/77edf915-6a1f-4e54-bc80-4ded295c9ea9)

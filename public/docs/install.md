@@ -3,7 +3,7 @@
 
 ## Docker Setup
 
-See the README in the [.docker-setup](https://github.com/dawitalemu4/keycurl/tree/main/.docker-setup) folder for the docker setup guide.
+See the README in the [.docker-setup](https://github.com/4dawit/keycurl/tree/main/.docker-setup) folder for the docker setup guide.
 
 
 ## Local Setup
@@ -12,7 +12,7 @@ To locally run keycurl, you need to have Go, PostgreSQL, Bash, and cURL installe
 
 1. Download the ZIP of the repo or clone the repository
 ```bash
-git clone https://github.com/dawitalemu4/keycurl.git
+git clone https://github.com/4dawit/keycurl.git
 ```
 
 2. Install the dependencies
