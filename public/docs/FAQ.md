@@ -8,4 +8,4 @@
 
 **A:** I don't want to pay for cloud resources for your convenience. Jokes aside, it's impossible to make API requests to an API that is locally hosted from keycurl if it was hosted on a deployed server (without having a user download something locally), and I plan on using this on APIs I'm building locally.
 
-Leave a post in the [discussions](https://github.com/dawitalemu4/keycurl/discussions) if you have any questions.
+Leave a post in the [discussions](https://github.com/4dawit/keycurl/discussions) if you have any questions.

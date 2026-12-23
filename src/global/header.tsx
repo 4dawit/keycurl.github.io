@@ -11,7 +11,7 @@ const Header: Component = () => {
                 <p>keycurl:~</p>
             </div>
             <div id='header-links'>
-                <a href='https://github.com/dawitalemu4/keycurl' target='_blank'><TbBrandGithub /></a>
+                <a href='https://github.com/4dawit/keycurl' target='_blank'><TbBrandGithub /></a>
                 <a href='https://mail.google.com/mail?view=cm&fs=1&to=postwoman.dev@gmail.com&su=Draft' target='_blank'><AiOutlineMail /></a>
             </div>
         </div>

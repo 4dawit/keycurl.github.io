@@ -1,5 +1,5 @@
-![GitHub Repo stars](https://img.shields.io/github/stars/dawitalemu4/keycurl?style=for-the-badge&logo=github)
-![GitHub forks](https://img.shields.io/github/forks/dawitalemu4/keycurl?style=for-the-badge&logo=github&color=green)
+![GitHub Repo stars](https://img.shields.io/github/stars/4dawit/keycurl?style=for-the-badge&logo=github)
+![GitHub forks](https://img.shields.io/github/forks/4dawit/keycurl?style=for-the-badge&logo=github&color=green)
 
 Keycurl is a self-hosted dev tool that achieves what postman does but with my personal preferences in its functionality and design. Made with Go (Echo), HTMX, and cURL.
 
